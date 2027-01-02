@@ -2,15 +2,15 @@
  "webapp": "courtdrills",
  "route": "/courtdrills/",
  "fallback_mirror": "https://unclehowell.github.io/cedwyn-courtdrills/",
- "register_version": "1.1.0",
- "built": "2026-12-27",
- "central_synced_utc": "2026-11-08T06:08:48Z",
+ "register_version": "1.1.1",
+ "built": "2027-01-01",
+ "central_synced_utc": "2026-12-29T07:15:12Z",
  "counts": {
   "points": 23,
   "on_record": 18,
   "family_case": 5,
   "cited_evidence": 8,
-  "central_fields_held": 4
+  "central_fields_held": 8
  },
  "cited_evidence": [
   "EV-0049",
@@ -22,12 +22,7 @@
   "EV-0225",
   "EV-0244"
  ],
- "missing_from_central": [
-  "EV-0103",
-  "EV-0105",
-  "EV-0122",
-  "EV-0225"
- ],
+ "missing_from_central": [],
  "records": {
   "EV-0049": {
    "id": "EV-0049",
@@ -47,6 +42,33 @@
    "status": "HELD",
    "page": "/research/evidence/ev-0094-cadw-barn-survey-photo-1988/"
   },
+  "EV-0103": {
+   "id": "EV-0103",
+   "kind": "evidence",
+   "title": "\"History fight to save farm\": South Wales Echo report on Cadw inspection and spot-listing",
+   "date_display": "3 December 1988",
+   "date_sort": "1988-12-03",
+   "status": "HELD",
+   "page": "/research/evidence/ev-0103-echo-history-fight-save-farm/"
+  },
+  "EV-0105": {
+   "id": "EV-0105",
+   "kind": "evidence",
+   "title": "Western Mail report: \"Farmer fails in final eviction hearing\"",
+   "date_display": "6 December 1988",
+   "date_sort": "1988-12-06",
+   "status": "HELD",
+   "page": "/research/evidence/ev-0105-western-mail-final-eviction-hearing-1988/"
+  },
+  "EV-0122": {
+   "id": "EV-0122",
+   "kind": "evidence",
+   "title": "European Commission of Human Rights application 14464/88 and inadmissibility decision",
+   "date_display": "lodged 3 May 1988; registered 12 December 1988; declared inadmissible 14 April 1989",
+   "date_sort": "1989-04-14",
+   "status": "HELD",
+   "page": "/research/evidence/ev-0122-echr-application-14464-88-inadmissibility/"
+  },
   "EV-0147": {
    "id": "EV-0147",
    "kind": "evidence",
@@ -55,6 +77,15 @@
    "date_sort": "2026-03-23",
    "status": "HELD",
    "page": null
+  },
+  "EV-0225": {
+   "id": "EV-0225",
+   "kind": "evidence",
+   "title": "Trade directories, 1868–1901: John Williams at “Great House”, Llandough",
+   "date_display": "1868, 1875, 1880, 1887, 1891 and 1901",
+   "date_sort": "1868",
+   "status": "HELD (public online copy). Quotes read from the linked pages, 19 Oct 2026.",
+   "page": "https://research.bucklerfamily.estate/evidence/ev-0225-trade-directories-1868-1901-john-williams-great-house/"
   },
   "EV-0244": {
    "id": "EV-0244",
@@ -713,5 +744,5 @@
   }
  ],
  "about": "An evidenced register of the Great House Farm (Tŷ Mawr), Llandough proceedings, 1955–1989, and the surviving-records position since: procedural unfairness (default view), court mistakes on the face of the record, and other miscarriages of justice. 23 points: 18 on the record, 5 the family's case. Each point carries its date, forum, what happened, why it matters and its source. basis \"record\" = the facts stated are on the face of the cited record; basis \"family's case\" = the reading is the family's argument, not a finding. Status as at 27 December 2026: public enquiry, thesis and museum research. Suspected fraud or concealment is not a finding, and the legal threshold to set aside BP Properties Ltd v Buckler [1987] EWCA Civ 2 or Buckler v United Kingdom (14464/88, 1989) is not met on the evidence held. Learning exactly what happened comes first.",
- "sha256": "3a19242b6a7b55689548b7309d2b0dcfb2be476c808ba045a67236e838a62af5"
+ "sha256": "8beafa345117dbc1e7364ea2910def5ccc84c6c73029068e2ed486253bca6e7c"
 }

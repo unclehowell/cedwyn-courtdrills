@@ -1,0 +1,109 @@
+/*! Court Drills dashboard · base tokens, shell spacing and glass surfaces.
+ *  Cedwyn Brand guideline v0.1.0 · as of 2027-01-01 · https://github.com/unclehowell/cedwyn-brand */
+/*! Court Drills dashboard · Cedwyn Brand guideline v0.1.0 · as of 2027-01-01
+ *  Source: https://github.com/unclehowell/cedwyn-brand (tokens/tokens.css, assets/brand.css)
+ *  Dashboard landing: gauges, bars, labels and stats only. Detail text lives in the modal.
+ *  Shared BucklerFamily header/footer/theme come from ghf-boot.js (data-ghf-native="auto"). */
+
+:root,
+html[data-ghf-mode="night"] {
+  color-scheme: dark;
+  --bg: #0b0d12;
+  --card: #151924;
+  --glass: rgba(22, 26, 36, 0.72);
+  --text: #f4f5f8;
+  --muted: #b9bfcc;
+  --line: rgba(255, 255, 255, 0.14);
+  --accent: #f2c94c;
+  --accent-text: #111111;
+  --accent-2: #8a7cff;
+  --ok: #6ee7a8;
+  --warn: #ffb86b;
+  --shadow-color: rgba(0, 0, 0, 0.55);
+  --sheen: rgba(255, 255, 255, 0.16);
+  --font: Barlow, "Helvetica Neue", Arial, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px;
+  --r-tag: 12px; --r-card: 16px; --r-panel: 20px; --r-hero: 24px; --r-pill: 999px;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.18), 0 10px 30px var(--shadow-color);
+  --shadow-lift: 0 2px 4px rgba(0, 0, 0, 0.18), 0 18px 44px var(--shadow-color);
+  --shadow-modal: 0 2px 8px rgba(0, 0, 0, 0.22), 0 30px 80px rgba(0, 0, 0, 0.38);
+  --glass-blur: 16px; --glass-saturate: 160%;
+  --glass-rim: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  --t-fast: 140ms; --t-base: 220ms; --t-slow: 320ms;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+html[data-ghf-mode="day"] {
+  color-scheme: light;
+  --bg: #f7f2e7;
+  --card: #ffffff;
+  --glass: rgba(255, 255, 255, 0.72);
+  --text: #17181c;
+  --muted: #5a5f6b;
+  --line: rgba(20, 20, 30, 0.12);
+  --accent: #4a1942;
+  --accent-text: #ffffff;
+  --accent-2: #4a3bb5;
+  --ok: #146c43;
+  --warn: #96550a;
+  --shadow-color: rgba(24, 24, 40, 0.16);
+  --sheen: rgba(255, 255, 255, 0.55);
+}
+
+html { background: var(--bg); -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(60% 45% at 85% -5%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%),
+    radial-gradient(50% 40% at 5% 10%, color-mix(in srgb, var(--accent-2) 14%, transparent), transparent 72%),
+    var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.65;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+*, *::before, *::after { box-sizing: border-box; }
+.num { font-variant-numeric: tabular-nums; }
+.label {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 11px;
+  line-height: 1.45;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+a { color: var(--accent); text-decoration: underline; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-color: currentColor; }
+button { font-family: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+html[data-ghf-mode="night"] ::selection { background: var(--accent); color: var(--accent-text); }
+
+/* ---------- Shared shell spacing and glass surfaces ---------- */
+main { display: block; padding-bottom: 8px; }
+.hero, .section { width: min(1120px, calc(100% - 32px)); margin-left: auto; margin-right: auto; }
+.hero { margin-top: 32px; }
+.section { margin-top: 32px; }
+
+.glass {
+  position: relative;
+  background: var(--card);
+  background: var(--glass);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-card);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+}
+.glass::after {
+  content: "";
+  position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  box-shadow: var(--glass-rim);
+}
+
