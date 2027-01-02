@@ -1,0 +1,79 @@
+/*! Court Drills dashboard · hero and section head (title, labels and stats only). */
+/* ---------- Hero: title, stats only ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 48px);
+  align-items: end;
+  padding: clamp(24px, 5vw, 48px);
+  border-radius: var(--r-hero);
+  overflow: hidden;
+  isolation: isolate;
+}
+.hero::before {
+  content: "";
+  position: absolute; inset: -30% -10% auto auto; width: 70%; height: 130%;
+  background:
+    radial-gradient(closest-side at 60% 35%, color-mix(in srgb, var(--accent) 24%, transparent), transparent 72%),
+    radial-gradient(closest-side at 30% 70%, color-mix(in srgb, var(--accent-2) 20%, transparent), transparent 74%);
+  filter: blur(6px);
+  pointer-events: none;
+  z-index: -1;
+}
+.hero-copy { min-width: 0; }
+.hero h1 {
+  margin: 14px 0 0;
+  font-family: var(--font);
+  font-weight: 300;
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.04;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text);
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.hero-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  align-content: end;
+}
+.hero-meta > div {
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  background: color-mix(in srgb, var(--card) 55%, transparent);
+}
+.hero-meta dt { color: var(--muted); }
+.hero-meta dd {
+  margin: 4px 0 0;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Section head ---------- */
+.section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin-bottom: 16px;
+}
+.section-head h2 {
+  margin: 6px 0 0;
+  font-family: var(--font);
+  font-weight: 300;
+  font-size: clamp(1.4rem, 2.6vw, 2rem);
+  line-height: 1.15;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+.section-hint { color: var(--accent); }
+

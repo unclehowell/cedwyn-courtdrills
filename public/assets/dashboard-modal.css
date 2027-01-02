@@ -1,0 +1,125 @@
+/*! Court Drills dashboard · modal, the only place with explanatory text. */
+/* ---------- Modal: all explanatory text ---------- */
+dialog.modal-card {
+  width: min(680px, calc(100vw - 32px));
+  max-width: none;
+  max-height: min(86vh, 900px);
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--r-hero);
+  background: var(--card);
+  background: var(--glass);
+  color: var(--text);
+  box-shadow: var(--shadow-modal);
+  overflow: hidden;
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+}
+dialog.modal-card[open] { display: flex; flex-direction: column; }
+dialog.modal-card::backdrop {
+  background: rgba(0, 0, 0, 0.58);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+html[data-ghf-mode="day"] dialog.modal-card::backdrop { background: rgba(20, 20, 30, 0.38); }
+.modal-head {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 22px 24px 14px;
+  border-bottom: 1px solid var(--line);
+}
+.modal-head > div { min-width: 0; }
+.modal-head .label { color: var(--accent); }
+.modal-head h2 {
+  margin: 6px 0 0;
+  font-family: var(--font);
+  font-weight: 500;
+  font-size: clamp(1.15rem, 2.2vw, 1.5rem);
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.modal-x {
+  flex: 0 0 auto;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text);
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color var(--t-fast) var(--ease), color var(--t-fast) var(--ease), background-color var(--t-fast) var(--ease);
+}
+.modal-x:hover, .modal-x:focus-visible { border-color: var(--accent); color: var(--accent); background: color-mix(in srgb, var(--text) 6%, transparent); }
+.modal-body { overflow: auto; padding: 18px 24px 24px; display: grid; gap: 14px; }
+.modal-body > :first-child { margin-top: 0; }
+.modal-body p { margin: 0; font-size: 14.5px; line-height: 1.62; color: var(--muted); }
+.modal-body p strong, .modal-body p b { color: var(--text); font-weight: 500; }
+.modal-sum { margin: 0; font-size: 12px; letter-spacing: 0.04em; color: var(--muted); font-variant-numeric: tabular-nums; }
+.modal-body h3 {
+  margin: 4px 0 -4px;
+  font-family: var(--font);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.detail-row {
+  padding: 13px 15px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  background: color-mix(in srgb, var(--card) 55%, transparent);
+}
+.detail-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.detail-label { font-size: 13px; font-weight: 500; color: var(--text); line-height: 1.4; }
+.detail-value { font-size: 12px; font-weight: 600; color: var(--accent); text-align: right; letter-spacing: 0.04em; font-variant-numeric: tabular-nums; }
+.detail-row p { margin: 5px 0 0; font-size: 12.5px; line-height: 1.5; color: var(--muted); }
+.detail-row a { font-size: 12.5px; overflow-wrap: anywhere; }
+blockquote.quote {
+  margin: 0;
+  padding: 12px 15px;
+  border-left: 2px solid var(--accent);
+  border-radius: 0 var(--r-tag) var(--r-tag) 0;
+  background: color-mix(in srgb, var(--card) 55%, transparent);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.point-list { display: grid; gap: 8px; }
+.point-btn {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+  width: 100%;
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-tag);
+  background: color-mix(in srgb, var(--card) 55%, transparent);
+  color: var(--text);
+  font: inherit;
+  font-size: 13.5px;
+  line-height: 1.45;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color var(--t-fast) var(--ease), transform var(--t-fast) var(--ease);
+}
+.point-btn:hover, .point-btn:focus-visible { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); transform: translateY(-1px); }
+.point-btn .pid { font-family: var(--font-mono); font-size: 11px; color: var(--accent); letter-spacing: 0.02em; flex: 0 0 auto; }
+.point-btn .pt { flex: 1 1 160px; min-width: 0; }
+.point-btn .pdate { font-size: 11px; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.src-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.src-list li { font-size: 13px; line-height: 1.5; color: var(--muted); }
+.src-list a { color: var(--accent); overflow-wrap: anywhere; }
+.noscript-note { margin: 24px auto; width: min(1120px, calc(100% - 32px)); font-size: 13px; color: var(--muted); }
+

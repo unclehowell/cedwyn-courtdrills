@@ -1,0 +1,45 @@
+/*! Court Drills dashboard · responsive and accessibility preferences. */
+/* ---------- Responsive ---------- */
+@media (max-width: 980px) {
+  .gauge-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bars-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 720px) {
+  .hero { grid-template-columns: 1fr; align-items: start; }
+}
+@media (max-width: 620px) {
+  .hero, .section { width: min(1120px, calc(100% - 24px)); }
+  .hero { margin-top: 20px; padding: 22px 18px; }
+  .section { margin-top: 26px; }
+  .gauge-grid { grid-template-columns: 1fr; gap: 12px; }
+  .tile { padding: 18px; }
+  .panel { padding: 18px; }
+  .modal-head { padding: 16px 16px 12px; }
+  .modal-body { padding: 14px 16px 18px; }
+  dialog.modal-card { width: calc(100vw - 20px); max-height: 88vh; border-radius: var(--r-panel); }
+  .hero-meta dd { font-size: 20px; }
+}
+
+/* ---------- Accessibility preferences ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.001ms !important; animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; }
+  .tile, .bar-row, .point-btn { transform: none !important; }
+  .tile::before { display: none; }
+  .bar-fill { transition: none !important; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .glass, .tile, .bar-row, .detail-row, .point-btn, dialog.modal-card {
+    background: var(--card);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .hero::before { display: none; }
+  .tile::before { display: none; }
+  dialog.modal-card::backdrop { -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  .glass, .tile, .bar-row { background: #fff; box-shadow: none; }
+  dialog.modal-card { display: none !important; }
+}
